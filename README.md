@@ -15,7 +15,7 @@
 
 <img align="right" width="160" src="giratina.gif" />
 
-I love data. Working as an AI Associate, building with machine learning and
+Working as an AI Associate, building with machine learning and
 data engineering.
 
 - 🛠️ Model work & the data engineering underneath it
